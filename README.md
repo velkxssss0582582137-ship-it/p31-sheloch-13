@@ -20,15 +20,15 @@ https://www.figma.com/design/eTBXnbA7BQ5SnThxm1kenZ/%D0%9A%D0%BE%D0%BC%D0%B0%D0%
 
 | | |
 |---|---|
-| Номер проверяемой команды | |
-| Ссылка на их файл Figma | |
-| Ссылка на их прототип (или «нет прототипа») | |
+| Номер проверяемой команды |2 |
+| Ссылка на их файл Figma |https://www.figma.com/proto/MesjluVtg942yAOkNj1DcS/02-%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0?node-id=96-1470&p=f&t=ODiJcWww4pxvsCFx-1&scaling=scale-down&content-scaling=fixed&page-id=28%3A2&starting-point-node-id=96%3A1434 |
+| Ссылка на их прототип (или «нет прототипа») |https://www.figma.com/proto/MesjluVtg942yAOkNj1DcS/02-%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0?node-id=96-1470&p=f&t=JJQLf345pjZ2ukYr-1&scaling=scale-down&content-scaling=fixed&page-id=28%3A2&starting-point-node-id=96%3A1434 |
 
 По умолчанию команда N проверяет команду N + 1, команда 8 проверяет команду 1. Если преподаватель на паре назначил другую пару, пишите ту команду, которую назначили.
 
-| Мы | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| Мы | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 
 |---|---|---|---|---|---|---|---|---|
-| Проверяем | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 1 |
+| Проверяем | 2 | 3 | 4 | 5 | 6 | 7 | 1 | 
 
 Ссылки возьмите из README их форка задания 12 (`https://github.com/<ник>/p31-06-dark-theme`) или спросите у самой команды. Если ссылка не открывается без входа, сразу скажите преподавателю: проверяемая команда должна открыть доступ.
 
